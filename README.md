@@ -200,6 +200,10 @@ No — it's a visual aid. Every graph fact is also in the Inventory and Gap Anal
 | File | Purpose |
 |---|---|
 | `pqc-calculator.html` | The tool — everything is in this one file |
+| `docs/index.html` | GitHub Pages copy of the tool |
 | `README.md` | This document |
+
+GitHub Pages builds from `/docs`. After editing the standalone tool, update the
+published copy with `cp pqc-calculator.html docs/index.html` and commit both files.
 
 *Aligned to NIST FIPS 203/204/205, NIST IR 8547, CNSA 2.0, and NIST CSF 2.0. .*
